@@ -1,10 +1,22 @@
 {
-  "dodo": "https://ваша-ссылка",
-  "rostics": "https://ваша-ссылка",
-  "vkusno": "https://ваша-ссылка",
-  "syty-batyr": "https://ваша-ссылка",
-  "yandex-eda": "https://ваша-ссылка",
-  "delivery": "https://ваша-ссылка",
-  "jobs": "https://ваша-ссылка"
+  "vkusno": {
+    "deliveryUrl": "https://vkusnoitochka.ru",
+    "jobsUrl": "https://clck.ru/3X8kDv"
+  },
+  "burger-king": {
+    "deliveryUrl": "https://burgerkingrus.ru",
+    "jobsUrl": "https://clck.ru/3X8kDv"
+  },
+  "dodo": {
+    "deliveryUrl": "https://dodopizza.ru",
+    "jobsUrl": "https://clck.ru/3X8kDv"
+  },
+  "rostics": {
+    "deliveryUrl": "https://rostics.ru",
+    "jobsUrl": "https://clck.ru/3X8kDv"
+  },
+  "syty-batyr": {
+    "deliveryUrl": "https://sb-pizza.ru",
+    "jobsUrl": "https://sb-pizza.ru"
+  }
 }
-
